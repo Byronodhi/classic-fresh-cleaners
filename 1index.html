@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriNova — Agribusiness Solutions</title>
+  <style>
+    :root {
+      --green: #1f5b3a;
+      --lime: #9ebf43;
+      --cream: #f5f1e8;
+      --dark: #183128;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--dark);
+      background: var(--cream);
+    }
+
+    nav {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1180px;
+      margin: auto;
+      padding: 0 24px;
+    }
+
+    .logo {
+      color: var(--green);
+      font-size: 24px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .nav-links { display: flex; gap: 28px; }
+
+    .nav-links a {
+      color: var(--dark);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--lime);
+      color: var(--dark);
+      padding: 14px 22px;
+      border-radius: 6px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .hero {
+      min-height: 520px;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      align-items: center;
+      gap: 48px;
+      max-width: 1180px;
+      margin: auto;
+      padding: 60px 24px 90px;
+    }
+
+    .hero h1 {
+      max-width: 650px;
+      margin: 0 0 20px;
+      color: var(--green);
+      font-size: clamp(46px, 7vw, 78px);
+      line-height: 0.98;
+    }
+
+    .hero p {
+      max-width: 580px;
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    .hero-image {
+      min-height: 430px;
+      border-radius: 160px 16px 160px 16px;
+      background:
+        linear-gradient(rgba(31,91,58,0.05), rgba(31,91,58,0.05)),
+        url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=900&q=85") center/cover;
+      box-shadow: 24px 24px 0 var(--lime);
+    }
+
+    .services {
+      background: var(--green);
+      color: var(--white);
+      padding: 72px 24px;
+    }
+
+    .services-inner {
+      max-width: 1180px;
+      margin: auto;
+    }
+
+    .services h2 {
+      margin: 0 0 36px;
+      font-size: 42px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      min-height: 210px;
+      padding: 28px;
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 10px;
+      background: rgba(255,255,255,0.06);
+    }
+
+    .card span {
+      color: var(--lime);
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .card h3 { margin: 24px 0 12px; font-size: 24px; }
+    .card p { line-height: 1.6; opacity: 0.86; }
+
+    @media (max-width: 760px) {
+      .nav-links { display: none; }
+      .hero { grid-template-columns: 1fr; padding-top: 40px; }
+      .hero h1 { font-size: 52px; }
+      .hero-image { min-height: 330px; }
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="logo" href="#">AgriNova</a>
+    <div class="nav-links">
+      <a href="#services">Solutions</a>
+      <a href="#">About</a>
+      <a href="#">Impact</a>
+    </div>
+    <a class="btn" href="#services">Grow with us</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Growing value from the ground up.</h1>
+        <p>We connect farmers, markets, and technology to build a stronger, more sustainable food supply chain.</p>
+        <a class="btn" href="#services">Explore our solutions</a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Green agricultural field at sunset"></div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="services-inner">
+        <h2>Built for better harvests</h2>
+        <div class="cards">
+          <article class="card">
+            <span>01</span>
+            <h3>Farm Support</h3>
+            <p>Practical advice, quality inputs, and data-led planning for productive farms.</p>
+          </article>
+          <article class="card">
+            <span>02</span>
+            <h3>Market Access</h3>
+            <p>Efficient distribution and reliable buyer connections for stronger returns.</p>
+          </article>
+          <article class="card">
+            <span>03</span>
+            <h3>Supply Chain</h3>
+            <p>Transparent logistics that move food fresher, faster, and with less waste.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
