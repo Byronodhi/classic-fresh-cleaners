@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Classic Fresh Cleaners offers professional residential cleaning, office cleaning, window cleaning, laundry, gardening, lawn mowing, landscaping, fumigation, and property maintenance." />
+  <meta name="description" content="Classic Fresh Cleaners offers professional residential cleaning, office cleaning, window cleaning, laundry, gardening, lawn mowing, landscaping, fumigation, and property maintenance countrywide." />
   <title>Classic Fresh Cleaners | Professional Cleaning &amp; Property Maintenance</title>
 
   <!-- Browser Tab Favicon -->
-  <link rel="icon" type="image/png" href="logo.png.jpeg" />
+  <link rel="icon" type="image/png" href="logo.png" />
 
   <!-- Google Fonts: Plus Jakarta Sans & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -857,6 +857,12 @@
       border-color: var(--danger-color);
     }
 
+    .field-hint {
+      font-size: 0.82rem;
+      color: var(--muted-text);
+      margin-top: 5px;
+    }
+
     .error-message {
       color: var(--danger-color);
       font-size: 0.83rem;
@@ -984,8 +990,8 @@
 
     .contact-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 28px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
     }
 
     .contact-card {
@@ -1018,6 +1024,11 @@
     .contact-icon-aqua {
       background-color: var(--fresh-aqua);
       color: var(--primary-navy);
+    }
+
+    .contact-icon-fb {
+      background-color: #1877F2;
+      color: var(--white);
     }
 
     .contact-card h3 {
@@ -1214,7 +1225,8 @@
 
       .services-grid,
       .why-us-grid,
-      .gallery-grid {
+      .gallery-grid,
+      .contact-grid {
         grid-template-columns: repeat(2, 1fr);
       }
 
@@ -1308,7 +1320,7 @@
     <div class="container header-container">
       <a href="#home" class="brand-logo" aria-label="Classic Fresh Cleaners Home">
         <img
-          src="logo.png.jpeg"
+          src="classic_fresh_cleaners/logo.png.jpeg.jpeg"
           alt="Classic Fresh Cleaners Logo"
           class="site-logo-img"
         />
@@ -1350,7 +1362,7 @@
     <section class="hero-section" id="home">
       <div class="hero-bg-wrapper">
         <img
-          src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1920&q=80"
+          src="classic_fresh_cleaners/General service maintainance.png"
           alt="Professional cleaner wiping down a bright modern interior surface"
           class="hero-bg-image"
         />
@@ -1358,10 +1370,10 @@
       </div>
 
       <div class="container hero-content">
-        <div class="hero-badge">Professional Cleaning &amp; Property Maintenance</div>
+        <div class="hero-badge">Professional Cleaning &amp; Property Maintenance · Countrywide</div>
         <h1 class="hero-title">Experience the Freshness of a Truly Clean Space.</h1>
         <p class="hero-description">
-          From spotless homes and professional office cleaning to laundry, gardening and property maintenance, Classic Fresh Cleaners delivers cleaning solutions that make your spaces feel fresh, comfortable and welcoming.
+          From spotless homes and professional office cleaning to laundry, gardening and property maintenance, Classic Fresh Cleaners delivers cleaning solutions across the country that make your spaces feel fresh, comfortable and welcoming.
         </p>
         <div class="hero-actions">
           <a href="#booking" class="btn btn-primary btn-lg">Book a Service</a>
@@ -1388,7 +1400,7 @@
           <span class="section-eyebrow">About Us</span>
           <h2 class="section-title">Dependable Indoor &amp; Outdoor Property Care</h2>
           <p class="about-lead">
-            Classic Fresh Cleaners provides comprehensive cleaning and property maintenance solutions tailored for homes, offices, and commercial properties.
+            Classic Fresh Cleaners provides comprehensive cleaning and property maintenance solutions tailored for homes, offices, and commercial properties countrywide.
           </p>
           <p class="about-text">
             We bring together indoor hygiene, garment care, pest management, and outdoor grounds maintenance under one roof—making it simple and convenient to keep every part of your property neat, healthy, and well-maintained.
@@ -1409,7 +1421,7 @@
             </li>
             <li>
               <svg class="check-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span>Flexible scheduling for one-time or recurring visits</span>
+              <span>Flexible scheduling for one-time or recurring visits countrywide</span>
             </li>
           </ul>
 
@@ -1425,7 +1437,7 @@
           <span class="section-eyebrow">What We Do</span>
           <h2 class="section-title">Cleaning &amp; Maintenance Services</h2>
           <p class="section-subtitle">
-            Select any service below to pre-fill your booking request and schedule a visit at your convenience.
+            Available countrywide—select any service below to pre-fill your booking request and schedule a visit at your convenience.
           </p>
         </div>
 
@@ -1433,7 +1445,7 @@
           <article class="service-card reveal-on-scroll">
             <div class="service-card-media">
               <img
-                src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=800&q=80"
+                src="classic_fresh_cleaners/Residential cleaning.webp"
                 alt="Freshly cleaned modern living room and kitchen"
                 loading="lazy"
               />
@@ -1490,8 +1502,8 @@
           <article class="service-card reveal-on-scroll">
             <div class="service-card-media">
               <img
-                src="https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=800&q=80"
-                alt="Neatly folded fresh laundry and pressed linens"
+                src="classic_fresh_cleaners/Laundry and Ironing.webp"
+                alt="Neatly folded fresh laundry and pressed linens in a bright laundry room"
                 loading="lazy"
               />
             </div>
@@ -1509,8 +1521,8 @@
           <article class="service-card reveal-on-scroll">
             <div class="service-card-media">
               <img
-                src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=80"
-                alt="Healthy garden beds and neatly tended outdoor plants"
+                src="classic_fresh_cleaners/Gardening.webp"
+                alt="Gardener pruning green garden shrubs and tending flowerbeds in a bright yard"
                 loading="lazy"
               />
             </div>
@@ -1528,8 +1540,8 @@
           <article class="service-card reveal-on-scroll">
             <div class="service-card-media">
               <img
-                src="https://images.unsplash.com/photo-1592417817098-8fd3d9eb14a5?auto=format&fit=crop&w=800&q=80"
-                alt="Freshly mowed green residential lawn with clean edges"
+                src="classic_fresh_cleaners/Lawn mowing.webp"
+                alt="Grounds worker in dark charcoal uniform with yellow trim pushing a lawn mower across a sunlit green lawn"
                 loading="lazy"
               />
             </div>
@@ -1566,8 +1578,8 @@
           <article class="service-card reveal-on-scroll">
             <div class="service-card-media">
               <img
-                src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&w=800&q=80"
-                alt="Clean and hygienic indoor environment protected against pests"
+                src="classic_fresh_cleaners/Fumigation and pest control.webp"
+                alt="Technician performing fumigation and pest control along a clean indoor baseboard and patio edge"
                 loading="lazy"
               />
             </div>
@@ -1585,7 +1597,7 @@
           <article class="service-card reveal-on-scroll">
             <div class="service-card-media">
               <img
-                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80"
+                src="classic_fresh_cleaners/General service maintainance.png"
                 alt="Property maintenance inspection and upkeep work"
                 loading="lazy"
               />
@@ -1611,7 +1623,7 @@
           <span class="section-eyebrow">Why Choose Us</span>
           <h2 class="section-title">Practical Care Built Around Your Needs</h2>
           <p class="section-subtitle">
-            We focus on clear communication, consistent quality, and comprehensive care for every space we service.
+            We focus on clear communication, consistent quality, and comprehensive care for every space we service across the country.
           </p>
         </div>
 
@@ -1637,7 +1649,7 @@
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
             </div>
             <h3>Convenient Booking</h3>
-            <p>Request a service online in seconds and send your details directly via WhatsApp or email.</p>
+            <p>Request a service online in seconds from any county and send your details directly via WhatsApp or email.</p>
           </div>
 
           <div class="feature-card reveal-on-scroll">
@@ -1693,7 +1705,7 @@
 
           <figure class="gallery-item reveal-on-scroll" tabindex="0" role="button" aria-label="View Office Cleaning photo">
             <img
-              src="https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=800&q=80"
+              src="classic_fresh_cleaners/Office cleaning.webp"
               alt="Sanitized and tidy modern corporate office desks"
               loading="lazy"
               data-caption="Office Cleaning — Clean and productive work environments"
@@ -1703,22 +1715,22 @@
             </figcaption>
           </figure>
 
-          <figure class="gallery-item reveal-on-scroll" tabindex="0" role="button" aria-label="View Window Cleaning photo">
+          <figure class="gallery-item reveal-on-scroll" tabindex="0" role="button" aria-label="View Fumigation and Pest Control photo">
             <img
-              src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80"
-              alt="Crystal clear streak-free glass windows"
+              src="classic_fresh_cleaners/Fumigation 2.webp"
+              alt="Technician performing fumigation and pest control along a clean indoor baseboard and patio edge"
               loading="lazy"
-              data-caption="Window Cleaning — Streak-free clarity for windows and glass"
+              data-caption="Fumigation & Pest Control — Targeted protection for indoor and patio areas"
             />
             <figcaption class="gallery-caption">
-              <span>Window Cleaning</span>
+              <span>Fumigation &amp; Pest Control</span>
             </figcaption>
           </figure>
 
           <figure class="gallery-item reveal-on-scroll" tabindex="0" role="button" aria-label="View Laundry Services photo">
             <img
-              src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=800&q=80"
-              alt="Freshly washed and neatly folded towels and garments"
+              src="classic_fresh_cleaners/Laundry & Ironing 2.webp"
+              alt="Neatly folded fresh laundry and pressed linens in a bright laundry room"
               loading="lazy"
               data-caption="Laundry Services — Freshly laundered and neatly pressed fabrics"
             />
@@ -1729,8 +1741,8 @@
 
           <figure class="gallery-item reveal-on-scroll" tabindex="0" role="button" aria-label="View Gardening photo">
             <img
-              src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=80"
-              alt="Well-maintained garden shrubs and trimmed hedges"
+              src="classic_fresh_cleaners/gardening2.webp"
+              alt="Gardener pruning green garden shrubs and tending flowerbeds in a bright yard"
               loading="lazy"
               data-caption="Gardening — Pruned shrubs, weeded beds, and healthy plants"
             />
@@ -1741,8 +1753,8 @@
 
           <figure class="gallery-item reveal-on-scroll" tabindex="0" role="button" aria-label="View Lawn Maintenance photo">
             <img
-              src="https://images.unsplash.com/photo-1598902108854-10e335adac99?auto=format&fit=crop&w=800&q=80"
-              alt="Neatly mowed lawn and clean residential compound"
+              src="classic_fresh_cleaners/Mowing2.webp"
+              alt="Grounds worker in dark charcoal uniform with yellow trim pushing a lawn mower across a sunlit green lawn"
               loading="lazy"
               data-caption="Lawn Maintenance — Evenly mowed grass and tidy compound edges"
             />
@@ -1758,10 +1770,10 @@
     <section class="section booking-section" id="booking">
       <div class="container">
         <div class="section-header text-center reveal-on-scroll">
-          <span class="section-eyebrow">Schedule a Visit</span>
+          <span class="section-eyebrow">Schedule a Visit · Countrywide Coverage</span>
           <h2 class="section-title">Book a Cleaning or Maintenance Service</h2>
           <p class="section-subtitle">
-            Fill in your details below and send your booking request instantly via WhatsApp or your preferred email application.
+            Our services are available countrywide. Select your county (or Countrywide) and fill in your details below to send your request via WhatsApp or email.
           </p>
         </div>
 
@@ -1823,9 +1835,66 @@
                 <span class="error-message" id="error-property-type" aria-live="polite"></span>
               </div>
 
-              <div class="form-group form-group-full">
-                <label for="service-location">Service Location / Area <span class="required">*</span></label>
-                <input type="text" id="service-location" name="serviceLocation" placeholder="Enter your neighbourhood, estate, or area" required autocomplete="street-address" />
+              <div class="form-group">
+                <label for="county-selection">County <span class="required">*</span></label>
+                <select id="county-selection" name="county" required>
+                  <option value="">-- Select County or Countrywide --</option>
+                  <option value="Countrywide (All Counties)">Countrywide (All Counties)</option>
+                  <option value="Baringo County">Baringo County</option>
+                  <option value="Bomet County">Bomet County</option>
+                  <option value="Bungoma County">Bungoma County</option>
+                  <option value="Busia County">Busia County</option>
+                  <option value="Elgeyo-Marakwet County">Elgeyo-Marakwet County</option>
+                  <option value="Embu County">Embu County</option>
+                  <option value="Garissa County">Garissa County</option>
+                  <option value="Homa Bay County">Homa Bay County</option>
+                  <option value="Isiolo County">Isiolo County</option>
+                  <option value="Kajiado County">Kajiado County</option>
+                  <option value="Kakamega County">Kakamega County</option>
+                  <option value="Kericho County">Kericho County</option>
+                  <option value="Kiambu County">Kiambu County</option>
+                  <option value="Kilifi County">Kilifi County</option>
+                  <option value="Kirinyaga County">Kirinyaga County</option>
+                  <option value="Kisii County">Kisii County</option>
+                  <option value="Kisumu County">Kisumu County</option>
+                  <option value="Kitui County">Kitui County</option>
+                  <option value="Kwale County">Kwale County</option>
+                  <option value="Laikipia County">Laikipia County</option>
+                  <option value="Lamu County">Lamu County</option>
+                  <option value="Machakos County">Machakos County</option>
+                  <option value="Makueni County">Makueni County</option>
+                  <option value="Mandera County">Mandera County</option>
+                  <option value="Marsabit County">Marsabit County</option>
+                  <option value="Meru County">Meru County</option>
+                  <option value="Migori County">Migori County</option>
+                  <option value="Mombasa County">Mombasa County</option>
+                  <option value="Murang'a County">Murang'a County</option>
+                  <option value="Nairobi County">Nairobi County</option>
+                  <option value="Nakuru County">Nakuru County</option>
+                  <option value="Nandi County">Nandi County</option>
+                  <option value="Narok County">Narok County</option>
+                  <option value="Nyamira County">Nyamira County</option>
+                  <option value="Nyandarua County">Nyandarua County</option>
+                  <option value="Nyeri County">Nyeri County</option>
+                  <option value="Samburu County">Samburu County</option>
+                  <option value="Siaya County">Siaya County</option>
+                  <option value="Taita-Taveta County">Taita-Taveta County</option>
+                  <option value="Tana River County">Tana River County</option>
+                  <option value="Tharaka-Nithi County">Tharaka-Nithi County</option>
+                  <option value="Trans Nzoia County">Trans Nzoia County</option>
+                  <option value="Turkana County">Turkana County</option>
+                  <option value="Uasin Gishu County">Uasin Gishu County</option>
+                  <option value="Vihiga County">Vihiga County</option>
+                  <option value="Wajir County">Wajir County</option>
+                  <option value="West Pokot County">West Pokot County</option>
+                </select>
+                <span class="field-hint">Services are available countrywide—choose your county or Countrywide.</span>
+                <span class="error-message" id="error-county-selection" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="service-location">Specific Town / Estate / Area <span class="required">*</span></label>
+                <input type="text" id="service-location" name="serviceLocation" placeholder="Enter your neighbourhood, estate, town, or area" required autocomplete="street-address" />
                 <span class="error-message" id="error-service-location" aria-live="polite"></span>
               </div>
 
@@ -1850,7 +1919,7 @@
             </div>
 
             <p class="booking-note">
-              <strong>Please Note:</strong> Selecting <em>Book Through Email</em> opens your device's default email application addressed to <strong>classicfreshcleaners@gmail.com</strong> with your details pre-filled. Your booking request is not confirmed until a member of Classic Fresh Cleaners responds to confirm availability.
+              <strong>Countrywide Service &amp; Booking Note:</strong> Classic Fresh Cleaners operates countrywide. Selecting <em>Book Through Email</em> opens your device's default email application addressed to <strong>classicfreshcleaners@gmail.com</strong> with your selected county and details pre-filled. Your booking request is not confirmed until a member of Classic Fresh Cleaners responds to confirm availability.
             </p>
           </form>
         </div>
@@ -1864,7 +1933,7 @@
           <span class="section-eyebrow">Questions &amp; Answers</span>
           <h2 class="section-title">Frequently Asked Questions</h2>
           <p class="section-subtitle">
-            Find quick answers about our services, booking process, and how to reach us.
+            Find quick answers about our services, countrywide coverage, booking process, and how to reach us.
           </p>
         </div>
 
@@ -1887,6 +1956,22 @@
 
           <div class="accordion-item">
             <h3 class="accordion-header">
+              <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-6" id="faq-btn-6">
+                <span>Do you offer services across different counties / countrywide?</span>
+                <svg class="accordion-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+            </h3>
+            <div class="accordion-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              <div class="accordion-body">
+                <p>
+                  Yes. Our services are available countrywide. In the booking form, simply select your specific county or choose <strong>Countrywide (All Counties)</strong> along with your town, estate, or area so we can coordinate service for your location.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
               <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
                 <span>How do I book a cleaning service?</span>
                 <svg class="accordion-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -1895,7 +1980,7 @@
             <div class="accordion-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
               <div class="accordion-body">
                 <p>
-                  Click the <strong>BOOK NOW</strong> button on any service card or scroll to our Booking section, complete the required fields, and choose either <strong>Book Through WhatsApp</strong> or <strong>Book Through Email</strong>. You can also call or message us directly on +254 798 708896.
+                  Click the <strong>BOOK NOW</strong> button on any service card or scroll to our Booking section, complete the required fields (including your county), and choose either <strong>Book Through WhatsApp</strong> or <strong>Book Through Email</strong>. You can also call or message us directly on +254 798 708896.
                 </p>
               </div>
             </div>
@@ -1927,7 +2012,7 @@
             <div class="accordion-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
               <div class="accordion-body">
                 <p>
-                  Submit your property type, location, and service details through our booking form via WhatsApp or email, or call us directly. Once we review the scope of work, we will provide a clear quotation tailored to your property.
+                  Submit your property type, county, location, and service details through our booking form via WhatsApp or email, or call us directly. Once we review the scope of work, we will provide a clear quotation tailored to your property.
                 </p>
               </div>
             </div>
@@ -1943,7 +2028,7 @@
             <div class="accordion-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
               <div class="accordion-body">
                 <p>
-                  You can reach Classic Fresh Cleaners by telephone at <a href="tel:+254798708896">+254 798 708896</a> or <a href="tel:+254112660833">+254 112 660833</a>, on WhatsApp at <a href="https://wa.me/254798708896" target="_blank" rel="noopener noreferrer">+254 798 708896</a>, or by email at <a href="mailto:classicfreshcleaners@gmail.com">classicfreshcleaners@gmail.com</a>.
+                  You can reach Classic Fresh Cleaners by telephone at <a href="tel:+254798708896">+254 798 708896</a> or <a href="tel:+254112660833">+254 112 660833</a>, on WhatsApp at <a href="https://wa.me/254798708896" target="_blank" rel="noopener noreferrer">+254 798 708896</a>, by email at <a href="mailto:classicfreshcleaners@gmail.com">classicfreshcleaners@gmail.com</a>, or on <a href="https://www.facebook.com/photo.php?fbid=122142587097226641&amp;set=a.122103508977226641&amp;type=3&amp;mibextid=rS40aB7S9Ucbxw6v" target="_blank" rel="noopener noreferrer">Facebook</a>.
                 </p>
               </div>
             </div>
@@ -1956,10 +2041,10 @@
     <section class="section contact-section" id="contact">
       <div class="container">
         <div class="section-header text-center reveal-on-scroll">
-          <span class="section-eyebrow">Get In Touch</span>
+          <span class="section-eyebrow">Get In Touch · Countrywide Service</span>
           <h2 class="section-title">Contact Classic Fresh Cleaners</h2>
           <p class="section-subtitle">
-            Reach out by phone, WhatsApp, or email to discuss your cleaning and property maintenance requirements.
+            Reach out by phone, WhatsApp, email, or Facebook—our services are available countrywide.
           </p>
         </div>
 
@@ -2002,6 +2087,22 @@
               </a>
             </div>
           </div>
+
+          <div class="contact-card reveal-on-scroll">
+            <div class="contact-icon contact-icon-fb" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+              </svg>
+            </div>
+            <h3>Facebook</h3>
+            <p class="contact-label">Social Updates &amp; Photos</p>
+            <a href="https://www.facebook.com/photo.php?fbid=122142587097226641&amp;set=a.122103508977226641&amp;type=3&amp;mibextid=rS40aB7S9Ucbxw6v" target="_blank" rel="noopener noreferrer" class="contact-link">Classic Fresh Cleaners</a>
+            <div class="mt-md">
+              <a href="https://www.facebook.com/photo.php?fbid=122142587097226641&amp;set=a.122103508977226641&amp;type=3&amp;mibextid=rS40aB7S9Ucbxw6v" target="_blank" rel="noopener noreferrer" class="btn btn-outline-navy btn-sm">
+                Visit Facebook
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -2014,7 +2115,7 @@
       <div class="footer-brand">
         <a href="#home" class="brand-logo footer-logo" aria-label="Classic Fresh Cleaners Home">
           <img
-            src="logo.png.jpeg"
+            src="classic_fresh_cleaners/logo.png.jpeg.jpeg"
             alt="Classic Fresh Cleaners Logo"
             class="site-logo-img"
           />
@@ -2024,7 +2125,7 @@
           </div>
         </a>
         <p class="footer-desc">
-          Professional residential, commercial, and outdoor property cleaning and maintenance solutions designed to keep every space fresh, clean, and welcoming.
+          Countrywide residential, commercial, and outdoor property cleaning and maintenance solutions designed to keep every space fresh, clean, and welcoming.
         </p>
       </div>
 
@@ -2061,6 +2162,10 @@
         <h4 class="footer-heading">Contact Us</h4>
         <ul class="footer-contact-list">
           <li>
+            <strong>Coverage:</strong><br />
+            <span>Countrywide Service Available</span>
+          </li>
+          <li>
             <strong>Telephone:</strong><br />
             <a href="tel:+254798708896">+254 798 708896</a>
           </li>
@@ -2075,6 +2180,10 @@
           <li>
             <strong>Email:</strong><br />
             <a href="mailto:classicfreshcleaners@gmail.com">classicfreshcleaners@gmail.com</a>
+          </li>
+          <li>
+            <strong>Facebook:</strong><br />
+            <a href="https://www.facebook.com/photo.php?fbid=122142587097226641&amp;set=a.122103508977226641&amp;type=3&amp;mibextid=rS40aB7S9Ucbxw6v" target="_blank" rel="noopener noreferrer">Classic Fresh Cleaners on Facebook</a>
           </li>
         </ul>
       </div>
@@ -2248,10 +2357,15 @@
           errId: 'error-property-type',
           validate: (val) => val.trim() !== '' ? '' : 'Please select your property type.'
         },
+        county: {
+          el: document.getElementById('county-selection'),
+          errId: 'error-county-selection',
+          validate: (val) => val.trim() !== '' ? '' : 'Please select your county or Countrywide.'
+        },
         serviceLocation: {
           el: document.getElementById('service-location'),
           errId: 'error-service-location',
-          validate: (val) => val.trim().length >= 2 ? '' : 'Please enter the service location or area.'
+          validate: (val) => val.trim().length >= 2 ? '' : 'Please enter the specific town, estate, or area.'
         }
       };
 
@@ -2315,6 +2429,7 @@
           serviceRequired: fields.serviceRequired.el.value.trim(),
           preferredDate: fields.preferredDate.el.value.trim(),
           propertyType: fields.propertyType.el.value.trim(),
+          county: fields.county.el.value.trim(),
           serviceLocation: fields.serviceLocation.el.value.trim(),
           additionalDetails: additionalDetailsEl && additionalDetailsEl.value.trim()
             ? additionalDetailsEl.value.trim()
@@ -2329,7 +2444,7 @@
 
           const data = getBookingData();
           const messageLines = [
-            'Hello Classic Fresh Cleaners, I would like to book a service:',
+            'Hello Classic Fresh Cleaners (Countrywide Service), I would like to book a service:',
             '',
             `*Full Name:* ${data.fullName}`,
             `*Phone Number:* ${data.phoneNumber}`,
@@ -2337,7 +2452,8 @@
             `*Service Required:* ${data.serviceRequired}`,
             `*Preferred Date:* ${data.preferredDate}`,
             `*Property Type:* ${data.propertyType}`,
-            `*Service Location:* ${data.serviceLocation}`,
+            `*County:* ${data.county}`,
+            `*Town / Estate / Area:* ${data.serviceLocation}`,
             `*Additional Details:* ${data.additionalDetails}`
           ];
 
@@ -2358,12 +2474,12 @@
 
           const data = getBookingData();
           const recipient = 'classicfreshcleaners@gmail.com';
-          const subject = encodeURIComponent('New Cleaning Service Booking Request');
+          const subject = encodeURIComponent(`New Cleaning Service Booking Request - ${data.county}`);
 
           const bodyLines = [
             'Hello Classic Fresh Cleaners,',
             '',
-            'I would like to request a cleaning/maintenance booking with the following details:',
+            'I would like to request a cleaning/maintenance booking (Countrywide Service) with the following details:',
             '',
             `Full Name: ${data.fullName}`,
             `Telephone Number: ${data.phoneNumber}`,
@@ -2371,7 +2487,8 @@
             `Service Required: ${data.serviceRequired}`,
             `Preferred Date: ${data.preferredDate}`,
             `Property Type: ${data.propertyType}`,
-            `Service Location: ${data.serviceLocation}`,
+            `County: ${data.county}`,
+            `Town / Estate / Area: ${data.serviceLocation}`,
             `Additional Details: ${data.additionalDetails}`,
             '',
             'Please confirm availability and advise on the next steps.'
